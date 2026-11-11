@@ -42,20 +42,6 @@
     },
     {
       "period": {
-        "uz": "2025 - 2026",
-        "ru": "2025 - 2026",
-        "en": "2025 - 2026"
-      },
-      "company": "School 21 IT",
-      "logo": "uploads/312b48e25cdd36d6.jpg",
-      "role": {
-        "uz": "Backend Developer",
-        "ru": "Backend Developer",
-        "en": "Backend Developer"
-      }
-    },
-    {
-      "period": {
         "uz": "2024 - 2025",
         "ru": "2024 - 2025",
         "en": "2024 - 2025"
@@ -66,6 +52,20 @@
         "uz": "Junior Backend Developer",
         "ru": "Junior Backend Developer",
         "en": "Junior Backend Developer"
+      }
+    },
+    {
+      "period": {
+        "uz": "2025 - 2026",
+        "ru": "2025 - 2026",
+        "en": "2025 - 2026"
+      },
+      "company": "School 21 IT",
+      "logo": "uploads/312b48e25cdd36d6.jpg",
+      "role": {
+        "uz": "Backend Developer",
+        "ru": "Backend Developer",
+        "en": "Backend Developer"
       }
     }
   ],
