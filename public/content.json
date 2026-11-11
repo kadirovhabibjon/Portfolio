@@ -42,20 +42,6 @@
     },
     {
       "period": {
-        "uz": "2024 - 2025",
-        "ru": "2024 - 2025",
-        "en": "2024 - 2025"
-      },
-      "company": "UZEngineering",
-      "logo": "uploads/86e770cd655e8075.png",
-      "role": {
-        "uz": "Junior Backend Developer",
-        "ru": "Junior Backend Developer",
-        "en": "Junior Backend Developer"
-      }
-    },
-    {
-      "period": {
         "uz": "2025 - 2026",
         "ru": "2025 - 2026",
         "en": "2025 - 2026"
@@ -66,6 +52,20 @@
         "uz": "Backend Developer",
         "ru": "Backend Developer",
         "en": "Backend Developer"
+      }
+    },
+    {
+      "period": {
+        "uz": "2024 - 2025",
+        "ru": "2024 - 2025",
+        "en": "2024 - 2025"
+      },
+      "company": "UZEngineering",
+      "logo": "uploads/86e770cd655e8075.png",
+      "role": {
+        "uz": "Junior Backend Developer",
+        "ru": "Junior Backend Developer",
+        "en": "Junior Backend Developer"
       }
     }
   ],
