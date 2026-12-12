@@ -285,6 +285,27 @@
         "ru": "MCP-сервис (Model Context Protocol) для автоматизации процессов рекрутинга: даёт AI-агентам безопасный доступ к HR-данным и инструментам. В составе команды разрабатывал новый функционал и вливал его в основную ветку через code review.",
         "en": "MCP (Model Context Protocol) service for automating recruiting workflows, giving AI agents secure access to HR data and tools. As a team member, I developed new features and merged them into the main branch through code review."
       }
+    },
+    {
+      "name": "Value Chain Engine ",
+      "image": "uploads/c38650ba6b5c44ff.webp",
+      "url": "https://www.ipotekabank.uz/",
+      "tags": [
+        "Python",
+        "MCP",
+        "AI Agents",
+        "Jira",
+        "API Confluence",
+        "API GitLab",
+        "API JupyterHub",
+        "REST API",
+        "Docker"
+      ],
+      "description": {
+        "uz": "Ipoteka Bankning MetaDesk platformasi uchun ichki dvijok. U Jira, Confluence va GitLab'dan ma'lumotlarni yig'ib, ishlarning boshidan oxirigacha qiymat zanjirini ko'rsatadi. Servisni, jumladan uni AI Intake agenti bilan bog'laydigan MCP serverni ham o'zim loyihalab, ishlab chiqdim. JupyterHub ichida doim ishlab turadigan umumiy servis sifatida ishlaydi va AI departamenti uni production'da ishlatadi.",
+        "ru": "Внутренний движок для платформы MetaDesk Ipoteka банка, который строит сквозную цепочку создания ценности, собирая данные из Jira, Confluence и GitLab. Самостоятельно спроектировал и разработал сервис, включая MCP-сервер для связи с AI Intake агентом. Работает как постоянно доступный общий сервис внутри JupyterHub и используется в продакшене AI-департаментом.",
+        "en": "Internal engine for the Ipoteka bank's MetaDesk platform that builds an end-to-end value chain view of work by pulling data from Jira, Confluence and GitLab. Designed and built the service on my own, including an MCP server that connects it with the AI Intake agent. Runs as an always-on shared service inside JupyterHub and is used in production by the AI Department."
+      }
     }
   ],
   "videos": [],
